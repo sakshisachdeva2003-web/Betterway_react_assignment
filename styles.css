@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; }
+.app { padding: 20px; }
+.layout { display: flex; gap: 20px; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.card { border: 1px solid #ddd; padding: 10px; }
+.filters { display: flex; gap: 10px; margin-bottom: 20px; }
+.cart { min-width: 250px; border: 1px solid #ccc; padding: 10px; }
